@@ -65,8 +65,8 @@ export const HomePage = () => {
 
   return (
     <Container>
-      <h1 className="text-2xl font-medium text-neutral-900 mb-2">
-        Simple goods, thoughtfully made
+      <h1 className="text-2xl font-medium text-neutral-900 mb-2 mt-4">
+        Simple Goods, Thoughtfully Made
       </h1>
       <p className="text-neutral-500 mb-6">
         Neutral tones, everyday essentials
